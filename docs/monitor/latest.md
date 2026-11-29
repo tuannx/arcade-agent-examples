@@ -1,4 +1,4 @@
-# PR monitor — 2026-11-28
+# PR monitor — 2026-11-29
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -41,7 +41,6 @@
 - https://github.com/apache/seatunnel/pull/11962 · +3719/-47 · files 45 · comments 0 · [Feature][Zeta] Separate savepoint storage and introduce versioned bundles
 
 ## checkstyle/checkstyle
-- https://github.com/checkstyle/checkstyle/pull/19473 · +502/-3 · files 5 · comments 11 · Issue #10969: Fix false positives for pattern variables in RequireThisCheck
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
 - https://github.com/checkstyle/checkstyle/pull/21567 · +160/-145 · files 35 · comments 2 · Issue #21552: fix violation comment rules to match outside MODIFIERS
 - https://github.com/checkstyle/checkstyle/pull/21497 · +133/-1 · files 3 · comments 20 · Issue #18858: Fix EmptyLineSeparator false positive for anonymous class
@@ -50,6 +49,7 @@
 - https://github.com/checkstyle/checkstyle/pull/21835 · +197/-183 · files 62 · comments 0 · Issue #4997: Column number in DetailAST and DetailNode should start with 1
 - https://github.com/checkstyle/checkstyle/pull/19009 · +1290/-2 · files 28 · comments 120 · Issue #17707: Add new check JavaLineLengthCheck
 - https://github.com/checkstyle/checkstyle/pull/21671 · +597/-4 · files 25 · comments 5 · Issue #21670: Add DuplicateConditionIfChainCheck
+- https://github.com/checkstyle/checkstyle/pull/21752 · +386/-57 · files 41 · comments 3 · Issue #3618: NeedBraces extention to support non simple singleline st…
 
 ## flowable/flowable-engine
 - https://github.com/flowable/flowable-engine/pull/3028 · +697/-0 · files 11 · comments 4 · Add ability to dynamically search for comments
