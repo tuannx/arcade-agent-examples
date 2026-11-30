@@ -14,6 +14,7 @@ facebook/react#35517
 facebook/react#35191
 facebook/react#35562
 vuejs/core#8701
+OpenFeign/feign#3719
 apache/seatunnel#10779
 apache/seatunnel#12201
 apache/seatunnel#12112
@@ -27,6 +28,7 @@ apache/seatunnel#11866
 apache/seatunnel#12591
 apache/seatunnel#12265
 apache/seatunnel#11962
+apache/seatunnel#10238
 checkstyle/checkstyle#21413
 checkstyle/checkstyle#21567
 checkstyle/checkstyle#21497

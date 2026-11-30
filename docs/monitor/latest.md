@@ -1,4 +1,4 @@
-# PR monitor — 2026-11-29
+# PR monitor — 2026-11-30
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,7 +23,7 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- no PR over threshold in top 30 updated
+- https://github.com/OpenFeign/feign/pull/3719 · +640/-38 · files 12 · comments 6 · Keep empty-string query parameter values
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 10 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
@@ -39,6 +39,7 @@
 - https://github.com/apache/seatunnel/pull/12591 · +531/-39 · files 7 · comments 0 · [Fix][Connector-V2] Bind complete field names in generated JDBC statements
 - https://github.com/apache/seatunnel/pull/12265 · +857/-270 · files 16 · comments 2 · [Improve][Zeta] Isolate coordinator admission from job lifecycle execution
 - https://github.com/apache/seatunnel/pull/11962 · +3719/-47 · files 45 · comments 0 · [Feature][Zeta] Separate savepoint storage and introduce versioned bundles
+- https://github.com/apache/seatunnel/pull/10238 · +492/-5 · files 10 · comments 26 · [Improve][Connector-V2][Starrocks-Source]Add `be_host_port_mapping` configuration
 
 ## checkstyle/checkstyle
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
@@ -116,4 +117,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
 
-Total matched: 89
+Total matched: 91
