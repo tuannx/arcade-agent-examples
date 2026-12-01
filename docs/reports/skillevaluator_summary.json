@@ -74,7 +74,7 @@
   "rci": 0.4644,
   "turbo_mq": 6.6751,
   "balanced_architecture_score": 0.5009,
-  "seconds": 2.0,
+  "seconds": 1.4,
   "analysis_json": "skillevaluator_analysis.json",
   "report_html": "skillevaluator.html"
 }

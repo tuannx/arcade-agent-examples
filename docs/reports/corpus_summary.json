@@ -12,7 +12,7 @@
       "smell_types": {
         "Dependency Cycle": 1
       },
-      "seconds": 0.9
+      "seconds": 0.6
     },
     "cobra": {
       "fork": "https://github.com/arcade-agent/cobra",

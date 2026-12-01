@@ -12,7 +12,7 @@
         "Scattered Parasitic Functionality": 5,
         "Link/Upstream Overload": 1
       },
-      "seconds": 0.8
+      "seconds": 0.5
     },
     "commons-io": {
       "sha": "2c6bf8dea065e96651661d5e277e35b2f343d879",
@@ -26,7 +26,7 @@
         "Scattered Parasitic Functionality": 2,
         "Link/Upstream Overload": 3
       },
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "commons-collections": {
       "sha": "a350e2c73bf61230afad1bf6f3dc770b2ddb36ee",
@@ -40,7 +40,7 @@
         "Scattered Parasitic Functionality": 2,
         "Link/Upstream Overload": 3
       },
-      "seconds": 0.7
+      "seconds": 0.5
     },
     "spring-core": {
       "sha": "93ff61fb1ff9b30654d5b44f488887ce100974f1",
@@ -53,7 +53,7 @@
         "Scattered Parasitic Functionality": 5,
         "Link/Upstream Overload": 5
       },
-      "seconds": 1.4
+      "seconds": 1.0
     },
     "spring-beans": {
       "sha": "93ff61fb1ff9b30654d5b44f488887ce100974f1",
@@ -67,7 +67,7 @@
         "Scattered Parasitic Functionality": 4,
         "Link/Upstream Overload": 4
       },
-      "seconds": 0.7
+      "seconds": 0.6
     },
     "spring-context": {
       "sha": "93ff61fb1ff9b30654d5b44f488887ce100974f1",
@@ -81,7 +81,7 @@
         "Scattered Parasitic Functionality": 8,
         "Link/Upstream Overload": 1
       },
-      "seconds": 0.9
+      "seconds": 0.6
     },
     "spring-web": {
       "sha": "93ff61fb1ff9b30654d5b44f488887ce100974f1",
@@ -95,7 +95,7 @@
         "Scattered Parasitic Functionality": 9,
         "Link/Upstream Overload": 2
       },
-      "seconds": 1.4
+      "seconds": 1.0
     },
     "kafka": {
       "sha": "800676c2e366bac8f32625697c67b68db5a817a1",
@@ -109,7 +109,7 @@
         "Scattered Parasitic Functionality": 4,
         "Link/Upstream Overload": 2
       },
-      "seconds": 11.5
+      "seconds": 7.8
     }
   }
 }
