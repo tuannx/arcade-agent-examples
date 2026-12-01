@@ -1,4 +1,4 @@
-# PR monitor — 2026-11-30
+# PR monitor — 2026-12-01
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -26,7 +26,7 @@
 - https://github.com/OpenFeign/feign/pull/3719 · +640/-38 · files 12 · comments 6 · Keep empty-string query parameter values
 
 ## apache/seatunnel
-- https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 10 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
+- https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
 - https://github.com/apache/seatunnel/pull/12201 · +1072/-55 · files 11 · comments 0 · [Improve][Zeta] Preserve WAIT queue order across master failover
 - https://github.com/apache/seatunnel/pull/12112 · +601/-28 · files 10 · comments 2 · [Improve][Connector-V2] Bound JDBC split assignment with request refill
 - https://github.com/apache/seatunnel/pull/12308 · +2028/-166 · files 19 · comments 3 · [Feature][Connector-V2][TiDB-CDC] Support multi-table sync in one source
@@ -95,7 +95,7 @@
 
 ## aeron-io/aeron
 - https://github.com/aeron-io/aeron/pull/1775 · +1523/-281 · files 41 · comments 9 · [Java] New term buffer cleanup logic
-- https://github.com/aeron-io/aeron/pull/2129 · +5138/-705 · files 28 · comments 3 · [Java] Allow contexts to be configured from Properties instance.
+- https://github.com/aeron-io/aeron/pull/2129 · +5138/-705 · files 28 · comments 4 · [Java] Allow contexts to be configured from Properties instance.
 
 ## testcontainers/testcontainers-java
 - https://github.com/testcontainers/testcontainers-java/pull/11140 · +278/-247 · files 3 · comments 0 · Change com.squareup.okhttp3:okhttp:5.1.0 to Apache HttpClient5
