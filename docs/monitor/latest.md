@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-01
+# PR monitor — 2026-12-02
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,14 +23,13 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- https://github.com/OpenFeign/feign/pull/3719 · +640/-38 · files 12 · comments 6 · Keep empty-string query parameter values
+- no PR over threshold in top 30 updated
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
 - https://github.com/apache/seatunnel/pull/12201 · +1072/-55 · files 11 · comments 0 · [Improve][Zeta] Preserve WAIT queue order across master failover
 - https://github.com/apache/seatunnel/pull/12112 · +601/-28 · files 10 · comments 2 · [Improve][Connector-V2] Bound JDBC split assignment with request refill
 - https://github.com/apache/seatunnel/pull/12308 · +2028/-166 · files 19 · comments 3 · [Feature][Connector-V2][TiDB-CDC] Support multi-table sync in one source
-- https://github.com/apache/seatunnel/pull/11215 · +583/-1 · files 7 · comments 19 · [Feature][Zeta] Add SeaTunnel Engine cluster health and topology metrics
 - https://github.com/apache/seatunnel/pull/12552 · +529/-17 · files 12 · comments 0 · [Feature][CLI] Add Cheaper Inference LLM gateway provider
 - https://github.com/apache/seatunnel/pull/12292 · +1594/-111 · files 17 · comments 1 · [Improve][Connector-V2] Lazy JDBC split generation with index probing
 - https://github.com/apache/seatunnel/pull/11897 · +559/-0 · files 3 · comments 13 · [Feature][CI&CD] Add upgrade compatibility STIP design document (Phase 2)
@@ -40,6 +39,7 @@
 - https://github.com/apache/seatunnel/pull/12265 · +857/-270 · files 16 · comments 2 · [Improve][Zeta] Isolate coordinator admission from job lifecycle execution
 - https://github.com/apache/seatunnel/pull/11962 · +3719/-47 · files 45 · comments 0 · [Feature][Zeta] Separate savepoint storage and introduce versioned bundles
 - https://github.com/apache/seatunnel/pull/10238 · +492/-5 · files 10 · comments 26 · [Improve][Connector-V2][Starrocks-Source]Add `be_host_port_mapping` configuration
+- https://github.com/apache/seatunnel/pull/9898 · +868/-28 · files 25 · comments 13 · [Feature][File] Add word parser for RAG support
 
 ## checkstyle/checkstyle
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
@@ -117,4 +117,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
 
-Total matched: 91
+Total matched: 90
