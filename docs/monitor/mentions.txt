@@ -25,9 +25,9 @@ apache/seatunnel#11867
 apache/seatunnel#11866
 apache/seatunnel#12591
 apache/seatunnel#12265
-apache/seatunnel#11962
 apache/seatunnel#10238
 apache/seatunnel#9898
+apache/seatunnel#10618
 checkstyle/checkstyle#21413
 checkstyle/checkstyle#21567
 checkstyle/checkstyle#21497
