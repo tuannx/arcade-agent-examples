@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-03
+# PR monitor — 2026-12-04
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -95,7 +95,7 @@
 
 ## aeron-io/aeron
 - https://github.com/aeron-io/aeron/pull/1775 · +1523/-281 · files 41 · comments 9 · [Java] New term buffer cleanup logic
-- https://github.com/aeron-io/aeron/pull/2129 · +5138/-705 · files 28 · comments 4 · [Java] Allow contexts to be configured from Properties instance.
+- https://github.com/aeron-io/aeron/pull/2129 · +5697/-673 · files 30 · comments 8 · [Java] Allow contexts to be configured from Properties instance.
 
 ## testcontainers/testcontainers-java
 - https://github.com/testcontainers/testcontainers-java/pull/11140 · +278/-247 · files 3 · comments 0 · Change com.squareup.okhttp3:okhttp:5.1.0 to Apache HttpClient5
