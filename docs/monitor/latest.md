@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-04
+# PR monitor — 2026-12-05
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -51,6 +51,8 @@
 - https://github.com/checkstyle/checkstyle/pull/19009 · +1290/-2 · files 28 · comments 120 · Issue #17707: Add new check JavaLineLengthCheck
 - https://github.com/checkstyle/checkstyle/pull/21671 · +597/-4 · files 25 · comments 5 · Issue #21670: Add DuplicateConditionIfChainCheck
 - https://github.com/checkstyle/checkstyle/pull/21752 · +386/-57 · files 41 · comments 3 · Issue #3618: NeedBraces extention to support non simple singleline st…
+- https://github.com/checkstyle/checkstyle/pull/21429 · +141/-80 · files 4 · comments 16 · Issue #19415: Fix IndentationCheck false positive for double-brace init
+- https://github.com/checkstyle/checkstyle/pull/21884 · +410/-19 · files 26 · comments 3 · Issue #8182: Add forceStrictCondition property to JavadocTagContinuationIndentationCheck
 
 ## flowable/flowable-engine
 - https://github.com/flowable/flowable-engine/pull/3028 · +697/-0 · files 11 · comments 4 · Add ability to dynamically search for comments
@@ -117,4 +119,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
 
-Total matched: 90
+Total matched: 92
