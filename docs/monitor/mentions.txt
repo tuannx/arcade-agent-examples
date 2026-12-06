@@ -56,7 +56,6 @@ apache/jmeter#6437
 apache/jmeter#6453
 apache/iceberg#10090
 apache/iceberg#11258
-apache/iceberg#10962
 apache/iceberg#12216
 apache/iceberg#12014
 apache/iceberg#11180
@@ -74,6 +73,7 @@ apache/iceberg#15101
 apache/iceberg#14800
 apache/iceberg#15830
 apache/iceberg#8202
+apache/iceberg#15211
 aeron-io/aeron#1775
 aeron-io/aeron#2129
 testcontainers/testcontainers-java#11140

@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-05
+# PR monitor — 2026-12-06
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -76,7 +76,6 @@
 ## apache/iceberg
 - https://github.com/apache/iceberg/pull/10090 · +455/-122 · files 7 · comments 12 · Parquet: Make row-group filters cooperate to filter
 - https://github.com/apache/iceberg/pull/11258 · +77/-9 · files 4 · comments 33 · More accurate estimate on parquet row groups size
-- https://github.com/apache/iceberg/pull/10962 · +119/-10 · files 4 · comments 46 · Core/RewriteFiles: Duplicate Data Bug - Fixed dropping delete files that are still required
 - https://github.com/apache/iceberg/pull/12216 · +2218/-1138 · files 35 · comments 1 · WIP: File format api
 - https://github.com/apache/iceberg/pull/12014 · +693/-48 · files 15 · comments 38 · Core: Implementation of version metadata table for view
 - https://github.com/apache/iceberg/pull/11180 · +3605/-18 · files 36 · comments 181 · API, Core: Add scan planning apis to REST Catalog
@@ -94,6 +93,7 @@
 - https://github.com/apache/iceberg/pull/14800 · +954/-139 · files 52 · comments 20 · Spark, Arrow, Parquet: Add vectorized read support for parquet v2 encodings 
 - https://github.com/apache/iceberg/pull/15830 · +588/-2 · files 2 · comments 24 · REST Spec: Add resolve endpoint for catalog objects
 - https://github.com/apache/iceberg/pull/8202 · +15/-0 · files 2 · comments 56 · Core: Add KLL Datasketch as standard blob types to puffin file
+- https://github.com/apache/iceberg/pull/15211 · +1886/-297 · files 30 · comments 9 · support page skipping when using vectorized Parquet reader
 
 ## aeron-io/aeron
 - https://github.com/aeron-io/aeron/pull/1775 · +1523/-281 · files 41 · comments 9 · [Java] New term buffer cleanup logic
