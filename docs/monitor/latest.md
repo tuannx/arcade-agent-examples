@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-06
+# PR monitor — 2026-12-08
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,7 +23,10 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- no PR over threshold in top 30 updated
+- https://github.com/OpenFeign/feign/pull/3761 · +3934/-15 · files 24 · comments 1 · Add coroutine WebSocket session support
+- https://github.com/OpenFeign/feign/pull/3758 · +503/-11 · files 11 · comments 2 · Add JsonCodec SPI support for jackson-jr and JSON-java codecs
+- https://github.com/OpenFeign/feign/pull/3767 · +926/-0 · files 11 · comments 0 · Add feign-cdi module with a Jakarta CDI 4 extension for @FeignClient interfaces
+- https://github.com/OpenFeign/feign/pull/3768 · +1274/-0 · files 21 · comments 0 · Add feign-spring-bean module that registers @FeignInterface interfaces as Spring beans
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
@@ -45,7 +48,6 @@
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
 - https://github.com/checkstyle/checkstyle/pull/21567 · +160/-145 · files 35 · comments 2 · Issue #21552: fix violation comment rules to match outside MODIFIERS
 - https://github.com/checkstyle/checkstyle/pull/21497 · +133/-1 · files 3 · comments 20 · Issue #18858: Fix EmptyLineSeparator false positive for anonymous class
-- https://github.com/checkstyle/checkstyle/pull/21516 · +219/-1 · files 4 · comments 17 · Issue #6020: fix indentation of wrapped arguments in chained calls
 - https://github.com/checkstyle/checkstyle/pull/21673 · +691/-4 · files 25 · comments 4 · Issue #21672: Add DuplicateMapOrSetKeyCheck
 - https://github.com/checkstyle/checkstyle/pull/21835 · +197/-183 · files 62 · comments 0 · Issue #4997: Column number in DetailAST and DetailNode should start with 1
 - https://github.com/checkstyle/checkstyle/pull/19009 · +1290/-2 · files 28 · comments 120 · Issue #17707: Add new check JavaLineLengthCheck
@@ -53,6 +55,7 @@
 - https://github.com/checkstyle/checkstyle/pull/21752 · +386/-57 · files 41 · comments 3 · Issue #3618: NeedBraces extention to support non simple singleline st…
 - https://github.com/checkstyle/checkstyle/pull/21429 · +141/-80 · files 4 · comments 16 · Issue #19415: Fix IndentationCheck false positive for double-brace init
 - https://github.com/checkstyle/checkstyle/pull/21884 · +410/-19 · files 26 · comments 3 · Issue #8182: Add forceStrictCondition property to JavadocTagContinuationIndentationCheck
+- https://github.com/checkstyle/checkstyle/pull/21734 · +842/-1 · files 41 · comments 12 · Issue #21165: add MissingJavadocModule check
 
 ## flowable/flowable-engine
 - https://github.com/flowable/flowable-engine/pull/3028 · +697/-0 · files 11 · comments 4 · Add ability to dynamically search for comments
@@ -119,4 +122,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
 
-Total matched: 92
+Total matched: 96
