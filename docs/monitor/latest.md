@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-08
+# PR monitor — 2026-12-09
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,10 +23,7 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- https://github.com/OpenFeign/feign/pull/3761 · +3934/-15 · files 24 · comments 1 · Add coroutine WebSocket session support
-- https://github.com/OpenFeign/feign/pull/3758 · +503/-11 · files 11 · comments 2 · Add JsonCodec SPI support for jackson-jr and JSON-java codecs
-- https://github.com/OpenFeign/feign/pull/3767 · +926/-0 · files 11 · comments 0 · Add feign-cdi module with a Jakarta CDI 4 extension for @FeignClient interfaces
-- https://github.com/OpenFeign/feign/pull/3768 · +1274/-0 · files 21 · comments 0 · Add feign-spring-bean module that registers @FeignInterface interfaces as Spring beans
+- no PR over threshold in top 30 updated
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
@@ -122,4 +119,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
 
-Total matched: 96
+Total matched: 92
