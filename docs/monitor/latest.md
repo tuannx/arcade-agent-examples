@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-09
+# PR monitor — 2026-12-10
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -97,7 +97,6 @@
 
 ## aeron-io/aeron
 - https://github.com/aeron-io/aeron/pull/1775 · +1523/-281 · files 41 · comments 9 · [Java] New term buffer cleanup logic
-- https://github.com/aeron-io/aeron/pull/2129 · +5697/-673 · files 30 · comments 8 · [Java] Allow contexts to be configured from Properties instance.
 
 ## testcontainers/testcontainers-java
 - https://github.com/testcontainers/testcontainers-java/pull/11140 · +278/-247 · files 3 · comments 0 · Change com.squareup.okhttp3:okhttp:5.1.0 to Apache HttpClient5
@@ -119,4 +118,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
 
-Total matched: 92
+Total matched: 91

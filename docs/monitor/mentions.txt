@@ -75,7 +75,6 @@ apache/iceberg#15830
 apache/iceberg#8202
 apache/iceberg#15211
 aeron-io/aeron#1775
-aeron-io/aeron#2129
 testcontainers/testcontainers-java#11140
 testcontainers/testcontainers-java#11331
 testcontainers/testcontainers-java#4465
