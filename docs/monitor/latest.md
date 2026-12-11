@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-10
+# PR monitor — 2026-12-11
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -117,5 +117,6 @@
 - https://github.com/apache/tomcat/pull/914 · +762/-77 · files 20 · comments 5 · Add configurable compression
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1173 · +2957/-11 · files 24 · comments 2 · Add support for Brotli compression of responses
+- https://github.com/apache/tomcat/pull/1146 · +2018/-137 · files 468 · comments 32 · Add JUnit @Category-based smoke test suite as proof of concept
 
-Total matched: 91
+Total matched: 92
