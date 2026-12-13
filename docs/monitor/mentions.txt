@@ -15,7 +15,6 @@ facebook/react#35191
 facebook/react#35562
 vuejs/core#8701
 apache/seatunnel#10779
-apache/seatunnel#12201
 apache/seatunnel#12112
 apache/seatunnel#12308
 apache/seatunnel#12552
@@ -28,6 +27,9 @@ apache/seatunnel#12265
 apache/seatunnel#9898
 apache/seatunnel#10618
 apache/seatunnel#12672
+apache/seatunnel#10838
+apache/seatunnel#11900
+apache/seatunnel#12728
 checkstyle/checkstyle#21413
 checkstyle/checkstyle#21567
 checkstyle/checkstyle#21497

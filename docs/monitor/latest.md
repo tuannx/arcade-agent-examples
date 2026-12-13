@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-12
+# PR monitor — 2026-12-13
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -27,7 +27,6 @@
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
-- https://github.com/apache/seatunnel/pull/12201 · +1072/-55 · files 11 · comments 0 · [Improve][Zeta] Preserve WAIT queue order across master failover
 - https://github.com/apache/seatunnel/pull/12112 · +601/-28 · files 10 · comments 2 · [Improve][Connector-V2] Bound JDBC split assignment with request refill
 - https://github.com/apache/seatunnel/pull/12308 · +2028/-166 · files 19 · comments 3 · [Feature][Connector-V2][TiDB-CDC] Support multi-table sync in one source
 - https://github.com/apache/seatunnel/pull/12552 · +529/-17 · files 12 · comments 0 · [Feature][CLI] Add Cheaper Inference LLM gateway provider
@@ -40,6 +39,9 @@
 - https://github.com/apache/seatunnel/pull/9898 · +868/-28 · files 25 · comments 13 · [Feature][File] Add word parser for RAG support
 - https://github.com/apache/seatunnel/pull/10618 · +715/-27 · files 15 · comments 4 · [Improve][Zeta] Load storage-specific starter jars
 - https://github.com/apache/seatunnel/pull/12672 · +550/-20 · files 23 · comments 1 · [Fix][Format] Quote CSV strings using the configured delimiter
+- https://github.com/apache/seatunnel/pull/10838 · +2391/-5 · files 25 · comments 12 · [Feature][Zeta]Add dynamic metadata provider
+- https://github.com/apache/seatunnel/pull/11900 · +173/-6 · files 3 · comments 24 · [Fix][Zeta] Fix JobHistoryService IMap listener leak across master-role switches
+- https://github.com/apache/seatunnel/pull/12728 · +1302/-22 · files 14 · comments 0 · [Feature][Connector-V2][Kafka] Support custom CDC JSON source format
 
 ## checkstyle/checkstyle
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
@@ -118,4 +120,4 @@
 - https://github.com/apache/tomcat/pull/1168 · +1800/-237 · files 10 · comments 1 · Support the RFC 7239 Forwarded header in RemoteIpValve and RemoteIpFilter
 - https://github.com/apache/tomcat/pull/1146 · +2018/-137 · files 468 · comments 32 · Add JUnit @Category-based smoke test suite as proof of concept
 
-Total matched: 91
+Total matched: 93
