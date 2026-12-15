@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-14
+# PR monitor — 2026-12-15
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -55,6 +55,7 @@
 - https://github.com/checkstyle/checkstyle/pull/21429 · +141/-80 · files 4 · comments 16 · Issue #19415: Fix IndentationCheck false positive for double-brace init
 - https://github.com/checkstyle/checkstyle/pull/21884 · +410/-19 · files 26 · comments 3 · Issue #8182: Add forceStrictCondition property to JavadocTagContinuationIndentationCheck
 - https://github.com/checkstyle/checkstyle/pull/21734 · +842/-1 · files 41 · comments 12 · Issue #21165: add MissingJavadocModule check
+- https://github.com/checkstyle/checkstyle/pull/22133 · +863/-47 · files 5 · comments 3 · minor: Speed up previous statement search for comments in `CommentsIndentationCheck`
 
 ## flowable/flowable-engine
 - https://github.com/flowable/flowable-engine/pull/3028 · +697/-0 · files 11 · comments 4 · Add ability to dynamically search for comments
@@ -119,4 +120,4 @@
 - https://github.com/apache/tomcat/pull/914 · +762/-77 · files 20 · comments 5 · Add configurable compression
 - https://github.com/apache/tomcat/pull/1146 · +2018/-137 · files 468 · comments 32 · Add JUnit @Category-based smoke test suite as proof of concept
 
-Total matched: 92
+Total matched: 93
