@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-19
+# PR monitor — 2026-12-20
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -38,10 +38,10 @@
 - https://github.com/apache/seatunnel/pull/12265 · +857/-270 · files 16 · comments 2 · [Improve][Zeta] Isolate coordinator admission from job lifecycle execution
 - https://github.com/apache/seatunnel/pull/9898 · +868/-28 · files 25 · comments 13 · [Feature][File] Add word parser for RAG support
 - https://github.com/apache/seatunnel/pull/10618 · +715/-27 · files 15 · comments 4 · [Improve][Zeta] Load storage-specific starter jars
-- https://github.com/apache/seatunnel/pull/12672 · +550/-20 · files 23 · comments 1 · [Fix][Format] Quote CSV strings using the configured delimiter
 - https://github.com/apache/seatunnel/pull/10838 · +2391/-5 · files 25 · comments 12 · [Feature][Zeta]Add dynamic metadata provider
 - https://github.com/apache/seatunnel/pull/11900 · +173/-6 · files 3 · comments 24 · [Fix][Zeta] Fix JobHistoryService IMap listener leak across master-role switches
 - https://github.com/apache/seatunnel/pull/12728 · +1302/-22 · files 14 · comments 0 · [Feature][Connector-V2][Kafka] Support custom CDC JSON source format
+- https://github.com/apache/seatunnel/pull/12545 · +835/-52 · files 7 · comments 4 · [Improve][CLI] Add opt-in --debug pipeline diagnostics
 
 ## checkstyle/checkstyle
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
