@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-22
+# PR monitor — 2026-12-23
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -42,6 +42,7 @@
 - https://github.com/apache/seatunnel/pull/11900 · +173/-6 · files 3 · comments 24 · [Fix][Zeta] Fix JobHistoryService IMap listener leak across master-role switches
 - https://github.com/apache/seatunnel/pull/12728 · +1302/-22 · files 14 · comments 0 · [Feature][Connector-V2][Kafka] Support custom CDC JSON source format
 - https://github.com/apache/seatunnel/pull/12545 · +835/-52 · files 7 · comments 4 · [Improve][CLI] Add opt-in --debug pipeline diagnostics
+- https://github.com/apache/seatunnel/pull/12258 · +23471/-80 · files 154 · comments 8 · [Feature][Connector-V2] Add MariaDB JDBC and CDC connector support
 
 ## checkstyle/checkstyle
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
@@ -119,5 +120,6 @@
 - https://github.com/apache/tomcat/pull/987 · +800/-0 · files 7 · comments 0 · Improve/Refactor MBean Utilities and Add Unit Tests for Catalina MBeans
 - https://github.com/apache/tomcat/pull/914 · +762/-77 · files 20 · comments 5 · Add configurable compression
 - https://github.com/apache/tomcat/pull/1146 · +2018/-137 · files 468 · comments 32 · Add JUnit @Category-based smoke test suite as proof of concept
+- https://github.com/apache/tomcat/pull/980 · +595/-5 · files 6 · comments 1 · Improve test coverage for Catalina valves
 
-Total matched: 93
+Total matched: 95
