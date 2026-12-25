@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-24
+# PR monitor — 2026-12-25
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,7 +23,7 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- no PR over threshold in top 30 updated
+- https://github.com/OpenFeign/feign/pull/3838 · +2234/-197 · files 3 · comments 30 · build(deps): Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
@@ -116,10 +116,10 @@
 - https://github.com/apache/tomcat/pull/316 · +1529/-1153 · files 92 · comments 11 · refactor: standardize the HTML, CSS and JSP in the webapps folder.
 - https://github.com/apache/tomcat/pull/873 · +563/-0 · files 5 · comments 2 · Filter to limit target file size of ranged put request
 - https://github.com/apache/tomcat/pull/985 · +1056/-0 · files 5 · comments 0 · Improve test coverage for storeconfig module
-- https://github.com/apache/tomcat/pull/986 · +724/-0 · files 5 · comments 0 · Add unit and integration tests for SSI module (catalina/ssi)
 - https://github.com/apache/tomcat/pull/987 · +800/-0 · files 7 · comments 0 · Improve/Refactor MBean Utilities and Add Unit Tests for Catalina MBeans
 - https://github.com/apache/tomcat/pull/914 · +762/-77 · files 20 · comments 5 · Add configurable compression
 - https://github.com/apache/tomcat/pull/1146 · +2018/-137 · files 468 · comments 32 · Add JUnit @Category-based smoke test suite as proof of concept
 - https://github.com/apache/tomcat/pull/980 · +595/-5 · files 6 · comments 1 · Improve test coverage for Catalina valves
+- https://github.com/apache/tomcat/pull/473 · +547/-6 · files 7 · comments 5 · Add support for additional user attributes to DataSourceRealm
 
-Total matched: 95
+Total matched: 96
