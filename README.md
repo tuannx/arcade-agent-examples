@@ -50,3 +50,9 @@ make all        # all scenarios, reports in docs/reports/
 3. Remove the workflow to opt out. No lock-in.
 
 MIT · [arcade-agent](https://github.com/arcade-agent/arcade-agent)
+
+## Explore 463-Repo Comparison & Micro-Labs
+
+[![Change Atlas](https://github-atlas.com/badge/openai/codex.svg)](https://github-atlas.com/compare.html?utm_source=github)
+
+Compare architecture health, DX/AX, and supply-chain trust signals across **8 major OSS categories (463 repos)** on **[Change Atlas Ecosystem Compare](https://github-atlas.com/compare.html?utm_source=github)**, inspect the **[24-axis Language Matrix](https://github-atlas.com/insights.html?view=languages&utm_source=github)**, or browse low-answer agent Q&A patterns at **[Change Atlas Q&A](https://github-atlas.com/qa.html?utm_source=github)**. Companion MCP configs: [`AIKitLLC/github-atlas`](https://github.com/AIKitLLC/github-atlas).
