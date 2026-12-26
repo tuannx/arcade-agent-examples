@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-25
+# PR monitor — 2026-12-26
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -24,6 +24,7 @@
 
 ## OpenFeign/feign
 - https://github.com/OpenFeign/feign/pull/3838 · +2234/-197 · files 3 · comments 30 · build(deps): Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0
+- https://github.com/OpenFeign/feign/pull/3839 · +841/-1 · files 5 · comments 0 · Adds server-sent events support for plain Java clients
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
@@ -122,4 +123,4 @@
 - https://github.com/apache/tomcat/pull/980 · +595/-5 · files 6 · comments 1 · Improve test coverage for Catalina valves
 - https://github.com/apache/tomcat/pull/473 · +547/-6 · files 7 · comments 5 · Add support for additional user attributes to DataSourceRealm
 
-Total matched: 96
+Total matched: 97
