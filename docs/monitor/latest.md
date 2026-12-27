@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-26
+# PR monitor — 2026-12-27
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,14 +23,10 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- https://github.com/OpenFeign/feign/pull/3838 · +2234/-197 · files 3 · comments 30 · build(deps): Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0
-- https://github.com/OpenFeign/feign/pull/3839 · +841/-1 · files 5 · comments 0 · Adds server-sent events support for plain Java clients
+- https://github.com/OpenFeign/feign/pull/3870 · +3728/-283 · files 46 · comments 0 · Merge master into 14.x
 
 ## apache/seatunnel
-- https://github.com/apache/seatunnel/pull/10779 · +1157/-8 · files 8 · comments 11 · [Improve][Connector-V2][PostgreSQL-CDC] Prepare schema evolution parsing
 - https://github.com/apache/seatunnel/pull/12112 · +601/-28 · files 10 · comments 2 · [Improve][Connector-V2] Bound JDBC split assignment with request refill
-- https://github.com/apache/seatunnel/pull/12308 · +2028/-166 · files 19 · comments 3 · [Feature][Connector-V2][TiDB-CDC] Support multi-table sync in one source
-- https://github.com/apache/seatunnel/pull/12552 · +529/-17 · files 12 · comments 0 · [Feature][CLI] Add Cheaper Inference LLM gateway provider
 - https://github.com/apache/seatunnel/pull/12292 · +1594/-111 · files 17 · comments 1 · [Improve][Connector-V2] Lazy JDBC split generation with index probing
 - https://github.com/apache/seatunnel/pull/11897 · +559/-0 · files 3 · comments 13 · [Feature][CI&CD] Add upgrade compatibility STIP design document (Phase 2)
 - https://github.com/apache/seatunnel/pull/11867 · +746/-49 · files 4 · comments 2 · [Feature][Connector-CDC] Support composite primary key in MySQL CDC snapshot split
@@ -42,12 +38,15 @@
 - https://github.com/apache/seatunnel/pull/10838 · +2391/-5 · files 25 · comments 12 · [Feature][Zeta]Add dynamic metadata provider
 - https://github.com/apache/seatunnel/pull/11900 · +173/-6 · files 3 · comments 24 · [Fix][Zeta] Fix JobHistoryService IMap listener leak across master-role switches
 - https://github.com/apache/seatunnel/pull/12728 · +1302/-22 · files 14 · comments 0 · [Feature][Connector-V2][Kafka] Support custom CDC JSON source format
-- https://github.com/apache/seatunnel/pull/12545 · +835/-52 · files 7 · comments 4 · [Improve][CLI] Add opt-in --debug pipeline diagnostics
 - https://github.com/apache/seatunnel/pull/12258 · +23471/-80 · files 154 · comments 8 · [Feature][Connector-V2] Add MariaDB JDBC and CDC connector support
+- https://github.com/apache/seatunnel/pull/11702 · +842/-50 · files 16 · comments 2 · [Feature][Zeta] Prepare job log mode context and exact filename matching
+- https://github.com/apache/seatunnel/pull/12635 · +847/-24 · files 6 · comments 6 · [Fix][CLI] Redact complete credential assignment values
+- https://github.com/apache/seatunnel/pull/12661 · +747/-22 · files 33 · comments 7 · [Fix][Format] Refresh timestamp formatters when row precision changes
+- https://github.com/apache/seatunnel/pull/12660 · +1045/-150 · files 12 · comments 3 · [Fix][Format] Resolve Protobuf fields in their owning message
+- https://github.com/apache/seatunnel/pull/11174 · +7208/-59 · files 83 · comments 15 · [Feature][Translation] Add Spark 4.1 support
 
 ## checkstyle/checkstyle
 - https://github.com/checkstyle/checkstyle/pull/21413 · +104/-5173 · files 83 · comments 12 · Issue #21398: Replace source-controlled redirect pages with a centralized redirect mechanism
-- https://github.com/checkstyle/checkstyle/pull/21567 · +160/-145 · files 35 · comments 2 · Issue #21552: fix violation comment rules to match outside MODIFIERS
 - https://github.com/checkstyle/checkstyle/pull/21497 · +133/-1 · files 3 · comments 20 · Issue #18858: Fix EmptyLineSeparator false positive for anonymous class
 - https://github.com/checkstyle/checkstyle/pull/21673 · +691/-4 · files 25 · comments 4 · Issue #21672: Add DuplicateMapOrSetKeyCheck
 - https://github.com/checkstyle/checkstyle/pull/21835 · +197/-183 · files 62 · comments 0 · Issue #4997: Column number in DetailAST and DetailNode should start with 1
@@ -123,4 +122,4 @@
 - https://github.com/apache/tomcat/pull/980 · +595/-5 · files 6 · comments 1 · Improve test coverage for Catalina valves
 - https://github.com/apache/tomcat/pull/473 · +547/-6 · files 7 · comments 5 · Add support for additional user attributes to DataSourceRealm
 
-Total matched: 97
+Total matched: 96
