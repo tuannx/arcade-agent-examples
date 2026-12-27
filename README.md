@@ -1,5 +1,7 @@
 # Autoharness for maintainers
 
+> **Onboard via your AI agent:** Feed [`https://github-atlas.com/onboard.md`](https://github-atlas.com/onboard.md) into Claude Code, Codex, Cursor, or ChatGPT — it reads the site and routes you straight to the right architecture review, language pack, or Action.
+
 Run this on your repo first:
 
 ```yaml
