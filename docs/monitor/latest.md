@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-28
+# PR monitor — 2026-12-29
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -23,7 +23,7 @@
 - https://github.com/vuejs/core/pull/8701 · +581/-145 · files 9 · comments 1 · feat(keep-alive): allow custom caching strategy
 
 ## OpenFeign/feign
-- no PR over threshold in top 30 updated
+- https://github.com/OpenFeign/feign/pull/3881 · +649/-63 · files 16 · comments 0 · Cancel the in-flight request when an async result is cancelled
 
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/12112 · +601/-28 · files 10 · comments 2 · [Improve][Connector-V2] Bound JDBC split assignment with request refill
@@ -122,4 +122,4 @@
 - https://github.com/apache/tomcat/pull/980 · +595/-5 · files 6 · comments 1 · Improve test coverage for Catalina valves
 - https://github.com/apache/tomcat/pull/473 · +547/-6 · files 7 · comments 5 · Add support for additional user attributes to DataSourceRealm
 
-Total matched: 95
+Total matched: 96
