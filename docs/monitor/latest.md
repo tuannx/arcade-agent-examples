@@ -1,4 +1,4 @@
-# PR monitor — 2026-12-31
+# PR monitor — 2027-01-01
 
 ## django/django
 - https://github.com/django/django/pull/15990 · +838/-980 · files 59 · comments 73 · Replaced os.path by pathlib in tests.
@@ -28,7 +28,6 @@
 ## apache/seatunnel
 - https://github.com/apache/seatunnel/pull/12112 · +601/-28 · files 10 · comments 2 · [Improve][Connector-V2] Bound JDBC split assignment with request refill
 - https://github.com/apache/seatunnel/pull/12292 · +1594/-111 · files 17 · comments 1 · [Improve][Connector-V2] Lazy JDBC split generation with index probing
-- https://github.com/apache/seatunnel/pull/11897 · +559/-0 · files 3 · comments 13 · [Feature][CI&CD] Add upgrade compatibility STIP design document (Phase 2)
 - https://github.com/apache/seatunnel/pull/11867 · +746/-49 · files 4 · comments 2 · [Feature][Connector-CDC] Support composite primary key in MySQL CDC snapshot split
 - https://github.com/apache/seatunnel/pull/11866 · +580/-2 · files 8 · comments 15 · [Fix][Connector-V2] Fix PostgreSQL JDBC driver conflict with OpenGauss
 - https://github.com/apache/seatunnel/pull/12591 · +531/-39 · files 7 · comments 0 · [Fix][Connector-V2] Bind complete field names in generated JDBC statements
@@ -56,7 +55,7 @@
 - https://github.com/checkstyle/checkstyle/pull/21429 · +141/-80 · files 4 · comments 16 · Issue #19415: Fix IndentationCheck false positive for double-brace init
 - https://github.com/checkstyle/checkstyle/pull/21884 · +410/-19 · files 26 · comments 3 · Issue #8182: Add forceStrictCondition property to JavadocTagContinuationIndentationCheck
 - https://github.com/checkstyle/checkstyle/pull/21734 · +842/-1 · files 41 · comments 12 · Issue #21165: add MissingJavadocModule check
-- https://github.com/checkstyle/checkstyle/pull/22133 · +863/-47 · files 5 · comments 3 · minor: Speed up previous statement search for comments in `CommentsIndentationCheck`
+- https://github.com/checkstyle/checkstyle/pull/21782 · +174/-98 · files 5 · comments 24 · Issue #21726: Fix EmptyLineSeparator violation location
 
 ## flowable/flowable-engine
 - https://github.com/flowable/flowable-engine/pull/3028 · +697/-0 · files 11 · comments 4 · Add ability to dynamically search for comments
@@ -101,7 +100,7 @@
 
 ## aeron-io/aeron
 - https://github.com/aeron-io/aeron/pull/1775 · +1523/-281 · files 41 · comments 9 · [Java] New term buffer cleanup logic
-- https://github.com/aeron-io/aeron/pull/2342 · +648/-96 · files 36 · comments 0 · Fix Windows x86 shared-memory access and validate x86/x64 interoperability
+- https://github.com/aeron-io/aeron/pull/2342 · +687/-96 · files 36 · comments 0 · [C] Windows x86 shared-memory access and validate x86/x64 interoperability
 
 ## testcontainers/testcontainers-java
 - https://github.com/testcontainers/testcontainers-java/pull/11140 · +278/-247 · files 3 · comments 0 · Change com.squareup.okhttp3:okhttp:5.1.0 to Apache HttpClient5
@@ -123,4 +122,4 @@
 - https://github.com/apache/tomcat/pull/980 · +595/-5 · files 6 · comments 1 · Improve test coverage for Catalina valves
 - https://github.com/apache/tomcat/pull/473 · +547/-6 · files 7 · comments 5 · Add support for additional user attributes to DataSourceRealm
 
-Total matched: 97
+Total matched: 96

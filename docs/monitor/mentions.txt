@@ -17,7 +17,6 @@ vuejs/core#8701
 OpenFeign/feign#3881
 apache/seatunnel#12112
 apache/seatunnel#12292
-apache/seatunnel#11897
 apache/seatunnel#11867
 apache/seatunnel#11866
 apache/seatunnel#12591
@@ -43,7 +42,7 @@ checkstyle/checkstyle#21752
 checkstyle/checkstyle#21429
 checkstyle/checkstyle#21884
 checkstyle/checkstyle#21734
-checkstyle/checkstyle#22133
+checkstyle/checkstyle#21782
 flowable/flowable-engine#3028
 flowable/flowable-engine#3694
 flowable/flowable-engine#3797
