@@ -1,0 +1,18 @@
+name: Test arcade-agent-action v1.1.0
+
+on:
+  push:
+    branches: [test/arcade-agent-action-v1.1.0]
+
+permissions:
+  contents: read
+
+jobs:
+  architecture:
+    name: Architecture report
+    runs-on: ubuntu-latest
+    steps:
+      - uses: tuannx/arcade-agent-action@23150f74fe8a4f38dac3468a16eca9e6d90e6922
+        with:
+          source-path: scenarios/synthetic-smells/synthetic/before
+          language: python
