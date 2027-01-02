@@ -16,3 +16,15 @@ jobs:
         with:
           source-path: scenarios/synthetic-smells/synthetic/before
           language: python
+      - name: Verify job summary content
+        run: |
+          echo "=== GITHUB_STEP_SUMMARY ==="
+          cat "$GITHUB_STEP_SUMMARY"
+          echo "=== END ==="
+          grep -q "### Architecture report" "$GITHUB_STEP_SUMMARY"
+          grep -q "| Components |" "$GITHUB_STEP_SUMMARY"
+          grep -q "| Entities |" "$GITHUB_STEP_SUMMARY"
+          grep -q "| Edges |" "$GITHUB_STEP_SUMMARY"
+          grep -q "RCI (cohesive interactions)" "$GITHUB_STEP_SUMMARY"
+          grep -q "Architectural smells" "$GITHUB_STEP_SUMMARY"
+          grep -q 'https://github.com/tuannx/arcade-agent-action' "$GITHUB_STEP_SUMMARY"
